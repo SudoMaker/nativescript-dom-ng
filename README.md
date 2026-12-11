@@ -32,6 +32,10 @@ Via npm:
 
 **Note:** The package name is `dominative`, not `nativescript-dom-ng`. Please install `dominative`.
 
+### TypeScript
+
+DOMiNATIVE provides declarations for its own exports. For NativeScript DOM and framework JSX element types, see the separate [nativescript-dom types packages](https://github.com/nativescript-dom/types).
+
 
 ---
 
